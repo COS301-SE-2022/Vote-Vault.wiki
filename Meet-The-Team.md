@@ -1,3 +1,7 @@
-//Roles
+# Meet The Team
 
-//Name, surname, student number
+* ## Hugo Esterhuyse
+* ## Bevan Slabbert
+* ## Markus van Tubbergh
+* ## Hanroe Geyser
+* ## Dhashin Reddy
