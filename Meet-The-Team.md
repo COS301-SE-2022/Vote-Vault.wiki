@@ -1,4 +1,4 @@
-* ## Hugo Esterhuyse
+* ## Bevan Slabbert
      - **Bio:**
          //Short personal bio
      - **Info:**
@@ -6,10 +6,10 @@
      - **Skills:**
           //Skills relating to capstone
      - **Roll:**
-          //Capstone roll
+          Team Leader
      - **Linked In Profile:**
           //Link to linked in profile
-* ## Bevan Slabbert
+* ## Hugo Esterhuyse
      - **Bio:**
          //Short personal bio
      - **Info:**
