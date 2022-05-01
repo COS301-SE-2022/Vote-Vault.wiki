@@ -5,6 +5,8 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
+     - **Roll:**
+          //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Bevan Slabbert
@@ -14,6 +16,8 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
+     - **Roll:**
+          //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Markus van Tubbergh
@@ -23,6 +27,8 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
+     - **Roll:**
+          //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Hanroe Geyser
@@ -32,6 +38,8 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
+     - **Roll:**
+          //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Dhashin Reddy
@@ -41,5 +49,7 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
+     - **Roll:**
+          //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
