@@ -2,5 +2,6 @@ Welcome to the Vote-Vault wiki!
 * //Description link
 * //Demo video link
 * //SRS documentation
-* [Meet The Team](https://github.com/COS301-SE-2022/Vote-Vault/wiki/Meet-The-Team)
-* //
+* [Project Board](https://github.com/COS301-SE-2022/Vote-Vault/projects)
+* [Team member description and professional profile](https://github.com/COS301-SE-2022/Vote-Vault/wiki/Meet-The-Team)
+* //Some useful commands and other relevant and useful information
