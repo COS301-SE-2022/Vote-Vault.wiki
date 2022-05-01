@@ -1,5 +1,3 @@
-# Meet The Team
-
 * ## Hugo Esterhuyse
      - **Bio:**
          //Short personal bio
