@@ -1,14 +1,16 @@
 * ## Bevan Slabbert
      - **Bio:**
-         //Short personal bio
+         Third year Computer Science at the University of Pretoria.
      - **Info:**
-          //Information about yourself relating to capstone like experience with crypto of experience with the technologies
+          - Has experience in Ionic/Angular PWA development.
+          - Has experience in using Firebase in conjunction with Ionic/Angular.
+          - Has experience in database management.
      - **Skills:**
-          //Skills relating to capstone
+          - Proficient in web development technologies such as Typescript, HTML and CSS.
      - **Roll:**
           Team Leader
      - **Linked In Profile:**
-          //Link to linked in profile
+          https://www.linkedin.com/in/bevan-slabbert-5ba17a152/
 * ## Hugo Esterhuyse
      - **Bio:**
          //Short personal bio
