@@ -7,7 +7,7 @@
           - Has experience in database management.
      - **Skills:**
           - Proficient in web development technologies such as Typescript, HTML and CSS.
-     - **Roll:**
+     - **Role:**
           Team Leader
      - **Linked In Profile:**
           https://www.linkedin.com/in/bevan-slabbert-5ba17a152/
@@ -20,13 +20,13 @@
           - Experience in PWA development.
      - **Skills:**
           - Proficient in web development technologies such as Typescript, HTML, JavaScript, PHP and CSS.
-     - **Roll:**
+     - **Role:**
           Business Analyst
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Markus van Tubbergh
      - **Bio:**
-         //Short personal bio
+         - Third year student at University of Pretory doing Information and Knowledge Systems - Data Science
      - **Info:**
           - Experience in Angular development.
           - Experience in database management.
@@ -34,7 +34,7 @@
           - Experience in website development and management.
      - **Skills:**
           - Experienced in web development technologies such as HTML, CSS, JavaScript and PHP.
-     - **Roll:**
+     - **Role:**
           API Engineer
      - **Linked In Profile:**
           https://www.linkedin.com/in/markus-van-tubbergh-63a635141/
@@ -45,7 +45,7 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
-     - **Roll:**
+     - **Role:**
           Web Developer
      - **Linked In Profile:**
           //Link to linked in profile
@@ -57,7 +57,7 @@
           - Experience with PWA development
      - **Skills:**
           //Skills relating to capstone
-     - **Roll:**
+     - **Role:**
           Web developer
      - **Linked In Profile:**
           //Link to linked in profile
