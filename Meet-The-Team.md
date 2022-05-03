@@ -13,13 +13,15 @@
           https://www.linkedin.com/in/bevan-slabbert-5ba17a152/
 * ## Hugo Esterhuyse
      - **Bio:**
-         //Short personal bio
+         Third year Computer Science at the University of Pretoria.
      - **Info:**
-          //Information about yourself relating to capstone like experience with crypto of experience with the technologies
+          - Experience in Angular development.
+          - Experience in database management.
+          - Experience in PWA development.
      - **Skills:**
-          //Skills relating to capstone
+          - Proficient in web development technologies such as Typescript, HTML, JavaScript, PHP and CSS.
      - **Roll:**
-          //Capstone roll
+          Business Analyst
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Markus van Tubbergh
