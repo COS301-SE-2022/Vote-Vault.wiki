@@ -28,13 +28,16 @@
      - **Bio:**
          //Short personal bio
      - **Info:**
-          //Information about yourself relating to capstone like experience with crypto of experience with the technologies
+          - Experience in Angular development.
+          - Experience in database management.
+          - Experience in Flutter development.
+          - Experience in website development and management.
      - **Skills:**
-          //Skills relating to capstone
+          - Experienced in web development technologies such as HTML, CSS, JavaScript and PHP.
      - **Roll:**
           API Engineer
      - **Linked In Profile:**
-          //Link to linked in profile
+          https://www.linkedin.com/in/markus-van-tubbergh-63a635141/
 * ## Hanroe Geyser
      - **Bio:**
          Third year BSc Computer Science student at the University or Pretoria.
