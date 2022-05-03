@@ -26,7 +26,7 @@
           //Link to linked in profile
 * ## Markus van Tubbergh
      - **Bio:**
-         - Third year student at University of Pretory doing Information and Knowledge Systems - Data Science
+         - Third year student at University of Pretoria busy with my degree in Information and Knowledge Systems - Data Science
      - **Info:**
           - Experience in Angular development.
           - Experience in database management.
