@@ -48,12 +48,13 @@
           //Link to linked in profile
 * ## Dhashin Reddy
      - **Bio:**
-         //Short personal bio
+         Third year Computer Science student at the University of Pretoria
      - **Info:**
-          //Information about yourself relating to capstone like experience with crypto of experience with the technologies
+          - Experience in database management
+          - Experience with PWA development
      - **Skills:**
           //Skills relating to capstone
      - **Roll:**
-          //Capstone roll
+          Web developer
      - **Linked In Profile:**
           //Link to linked in profile
