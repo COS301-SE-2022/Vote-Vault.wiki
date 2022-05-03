@@ -1,5 +1,5 @@
 Welcome to the Vote-Vault wiki!
-![unknown](https://user-images.githubusercontent.com/86471999/166419659-f211606f-f76b-49f4-ba67-335d2d44ef56.png)
+![unknown](https://user-images.githubusercontent.com/86471999/166426210-88cb2c90-15d7-45fb-b062-684eba26cb75.png)
 * //Description link
 * //Demo video link
 * //SRS documentation
