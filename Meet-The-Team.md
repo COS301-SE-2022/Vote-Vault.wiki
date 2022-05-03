@@ -43,7 +43,7 @@
      - **Skills:**
           //Skills relating to capstone
      - **Roll:**
-          //Capstone roll
+          Web Developer
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Dhashin Reddy
