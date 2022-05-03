@@ -7,7 +7,7 @@
           - Has experience in database management.
      - **Skills:**
           - Proficient in web development technologies such as Typescript, HTML and CSS.
-     - **Role:**
+     - **Roll:**
           Team Leader
      - **Linked In Profile:**
           https://www.linkedin.com/in/bevan-slabbert-5ba17a152/
@@ -20,7 +20,7 @@
           - Experience in PWA development.
      - **Skills:**
           - Proficient in web development technologies such as Typescript, HTML, JavaScript, PHP and CSS.
-     - **Role:**
+     - **Roll:**
           Business Analyst
      - **Linked In Profile:**
           //Link to linked in profile
@@ -31,18 +31,18 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
-     - **Role:**
+     - **Roll:**
           API Engineer
      - **Linked In Profile:**
           //Link to linked in profile
 * ## Hanroe Geyser
      - **Bio:**
-         //Short personal bio
+         Third year BSc Computer Science student at the University or Pretoria.
      - **Info:**
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
-     - **Role:**
+     - **Roll:**
           Web Developer
      - **Linked In Profile:**
           //Link to linked in profile
@@ -53,7 +53,7 @@
           //Information about yourself relating to capstone like experience with crypto of experience with the technologies
      - **Skills:**
           //Skills relating to capstone
-     - **Role:**
+     - **Roll:**
           //Capstone roll
      - **Linked In Profile:**
           //Link to linked in profile
