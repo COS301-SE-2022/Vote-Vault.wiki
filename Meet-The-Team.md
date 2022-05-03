@@ -9,7 +9,7 @@
           - Proficient in web development technologies such as Typescript, HTML and CSS.
      - **Role:**
           Team Leader
-     - **Linked In Profile:**
+     - **LinkedIn Profile:**
           https://www.linkedin.com/in/bevan-slabbert-5ba17a152/
 * ## Hugo Esterhuyse
      - **Bio:**
@@ -22,7 +22,7 @@
           - Proficient in web development technologies such as Typescript, HTML, JavaScript, PHP and CSS.
      - **Role:**
           Business Analyst
-     - **Linked In Profile:**
+     - **LinkedIn Profile:**
           //Link to linked in profile
 * ## Markus van Tubbergh
      - **Bio:**
@@ -36,7 +36,7 @@
           - Experienced in web development technologies such as HTML, CSS, JavaScript and PHP.
      - **Role:**
           API Engineer
-     - **Linked In Profile:**
+     - **LinkedIn Profile:**
           https://www.linkedin.com/in/markus-van-tubbergh-63a635141/
 * ## Hanroe Geyser
      - **Bio:**
@@ -47,7 +47,7 @@
           //Skills relating to capstone
      - **Role:**
           Web Developer
-     - **Linked In Profile:**
+     - **LinkedIn Profile:**
           //Link to linked in profile
 * ## Dhashin Reddy
      - **Bio:**
@@ -59,5 +59,5 @@
           //Skills relating to capstone
      - **Role:**
           Web developer
-     - **Linked In Profile:**
+     - **LinkedIn Profile:**
           //Link to linked in profile
