@@ -59,7 +59,8 @@
           - Experience in database management
           - Experience with PWA development
      - **Skills:**
-          //Skills relating to capstone
+          - Proficient with basic front-end and back-end stack (HTML, CSS, JS, PHP, SQL)
+          - Experience with commercial API's 
      - **Role:**
           Web developer
      - **LinkedIn Profile:**
