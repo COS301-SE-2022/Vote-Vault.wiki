@@ -40,15 +40,18 @@
           https://www.linkedin.com/in/markus-van-tubbergh-63a635141/
 * ## Hanroe Geyser
      - **Bio:**
-         Third year BSc Computer Science student at the University or Pretoria.
+         Third year BSc Computer Science student at the University of Pretoria.
      - **Info:**
-          //Information about yourself relating to capstone like experience with crypto of experience with the technologies
+         - Experience in Mobile Application development with Ionic Angular.
+         - Experience with front-end and back-end web development.
+         - Experience in database management as well as database creation.
      - **Skills:**
-          //Skills relating to capstone
+         - Proficient with technologies related to back-end and front-end web development such as HTML, CSS, JavaScript and PHP.
+         - Proficient in database management as well as the construction thereof.
      - **Role:**
           Web Developer
      - **LinkedIn Profile:**
-          //Link to linked in profile
+          https://www.linkedin.com/in/hanroe-geyser-197b1721b
 * ## Dhashin Reddy
      - **Bio:**
          Third year Computer Science student at the University of Pretoria
