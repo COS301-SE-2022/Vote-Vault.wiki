@@ -1,6 +1,28 @@
 # Introduction
+  
+  The purpose of the project is to develop a mobile application for voting and a website for unrestricted access to voting results. The voting will be highly secure due to using smart contracts as well as blockchain to to save and verify a vote in a secure manner and to eliminate any suspicious tampering of votes and to automate the voting process in decentralized and transparent manner, to save and verify a vote and to make the results available for the public to view in the above mentioned website. The voting system utilize a mobile application on which voting officials can register and then will have access to administer voting on a mobile device.
+
 # User characteristics
+
+  //hang on
+
 # Functional requirements
+
+  ## Use Cases
+
+  ## Requirements
+
+     - A voting official will be able to login to the mobile application in which they gain authority to assist in any registration problems regarding voters.
+     - A voter should be able to scan their ID on the mobile app to complete the voting process.
+     - A vote together with other information from the voting process should be stored on the blockchain.
+     - A blockchain application should make use of smart contracts to count and register votes.
+     - The website should allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
+     - Different voting occasions should call for dynamically created voting forms with added voting fields that are not hard coded for each voting occasion with regards to the specific voting event.
+     - Front-end (Mobile application) should render the the form according to predefined standard.
+     - Voters should have a alternative to registering with a voting official. They should be able to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
+
+  ## Subsystems
+
 # Service Contracts
 # Class diagram
 # Quality requirements
