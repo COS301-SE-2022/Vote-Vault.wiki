@@ -23,7 +23,7 @@
      - **Role:**
           Business Analyst
      - **LinkedIn Profile:**
-          //Link to linked in profile
+          https://www.linkedin.com/in/hugo-esterhuyse-00b475115/
 * ## Markus van Tubbergh
      - **Bio:**
          - Third year student at University of Pretoria busy with my degree in Information and Knowledge Systems - Data Science
