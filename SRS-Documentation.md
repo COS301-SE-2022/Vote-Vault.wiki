@@ -4,7 +4,12 @@
 
 # User characteristics
 
-  //hang on
+  ## Voters
+   - Voters will use the application to cast a vote in an election.
+  ## Voting Officials
+   - Voting Officials will use the application to:
+        * Register voters so that they will be able to vote in the upcoming election.
+        * Add nominees to voting ballots using a dashboard.
 
 # Functional requirements
 
