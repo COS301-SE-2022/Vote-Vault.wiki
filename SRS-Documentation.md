@@ -17,13 +17,15 @@ The voting system utilizes a mobile application on which voting officials will n
 # Functional requirements
 
   ## Use Cases
-1. 
+1. Ballot Forms Use Case Diagram
 ![image](https://user-images.githubusercontent.com/93199902/168149547-7dfb4bc8-31e9-40fc-863c-a1f18f2b330a.png)
 
-2.
+2. Website Displaying Results Use Case Diagram
 ![image](https://user-images.githubusercontent.com/93199902/168149471-f8555b9d-ae96-4428-a640-f1baf3dafe4a.png)
 
-3. 
+3. Voter Registration Use Case Diagram
+![image](https://user-images.githubusercontent.com/93199902/168149873-909c3a42-126d-4903-b8c5-bab36e0e0b34.png)
+
   ## Requirements
    - A voting official will be able to login to the mobile application in which they gain authority to assist in any registration problems regarding voters.
    - A voter should be able to scan their ID on the mobile app to complete the voting process.
