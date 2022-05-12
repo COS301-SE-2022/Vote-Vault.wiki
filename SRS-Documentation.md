@@ -53,6 +53,7 @@ The voting system utilizes a mobile application on which voting officials will n
 
 # Service Contracts
 # Class diagram
+![VoteVaultClassDiagram](https://user-images.githubusercontent.com/86471999/168172003-514101ba-fb2b-4108-89de-ae2b7da0c4c7.jpg)
 # Quality requirements
 
   ## Performance Quality Requirements
