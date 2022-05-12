@@ -22,9 +22,11 @@ The voting system utilizes a mobile application on which voting officials will n
 ![image](https://user-images.githubusercontent.com/93199902/168149547-7dfb4bc8-31e9-40fc-863c-a1f18f2b330a.png)
 
 2. Website Displaying Results Use Case Diagram
+
 ![image](https://user-images.githubusercontent.com/93199902/168149471-f8555b9d-ae96-4428-a640-f1baf3dafe4a.png)
 
 3. Voter Registration Use Case Diagram
+
 ![image](https://user-images.githubusercontent.com/93199902/168149873-909c3a42-126d-4903-b8c5-bab36e0e0b34.png)
 
   ## Requirements
@@ -43,18 +45,23 @@ The voting system utilizes a mobile application on which voting officials will n
 # Service Contracts
 # Class diagram
 # Quality requirements
-  ##Performance Quality Requirements
+
+  ## Performance Quality Requirements
    1. The system must be able to handle a large amount of votes being cast at the same time without a noticeable loss to performance.
    2. When casting a vote the system must record and store the vote instantaneously.
-  ##Reliability Quality Requirements
+
+  ## Reliability Quality Requirements
    1. The system must not crash during any point of the voting process.
-  ##Scalability Quality Requirements
+
+  ## Scalability Quality Requirements
    1. The system must be able to accommodate different types of elections.
    2. The system must be able to handle elections which have a small voter turnout, to elections with a large voter turnout.
-  ##Security Maintainability Quality Requirements
+
+  ## Security Maintainability Quality Requirements
    1. The storage/counting of votes must not be compromised at any point in time since the results must be viewable in the future.
    2. No one must have access to the results of elections.
-  ##Usability Quality Requirements
+
+  ## Usability Quality Requirements
    1. The app must be easy to use for voting officials.
    2. The process of registering a voter or generating ballots must be streamlined so that it can be done in a quick and efficient manner.
    3. The website must have a clear indication of where to view what results/statistics.
