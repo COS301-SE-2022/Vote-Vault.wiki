@@ -1,11 +1,14 @@
 # Introduction
   
-  The purpose of the project is to develop a mobile application for voting and a website for unrestricted access to voting results. The voting will be highly secure due to using smart contracts as well as blockchain to to save and verify a vote in a secure manner and to eliminate any suspicious tampering of votes and to automate the voting process in decentralized and transparent manner, to save and verify a vote and to make the results available for the public to view in the above mentioned website. The voting system utilize a mobile application on which voting officials can register and then will have access to administer voting on a mobile device.
+  The purpose of the project is to develop a secure mobile application for voting/election purposes and a website for unrestricted access to voting results. Vote Vault aims to automate the voting process in a decentralized and transparent manner, to save and verify a vote and to make the results available for the public to view on a website. 
+
+The voting system utilizes a mobile application on which voting officials will need to register voters as well as generate ballots for any election that is to be held. The results of the election, and all previous elections, will be displayed on the above mentioned website together with some statistics such as age demographic.
 
 # User characteristics
 
   ## Voters
    - Voters will use the application to cast a vote in an election.
+   - Voters will use the website to view the results of an election.
   ## Voting Officials
    - Voting Officials will use the application to:
         * Register voters so that they will be able to vote in the upcoming election.
