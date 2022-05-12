@@ -18,7 +18,11 @@ The voting system utilizes a mobile application on which voting officials will n
 
   ## Use Cases
 1. 
+[Voter_forms_use_case_diagrams.drawio.pdf](https://github.com/COS301-SE-2022/Vote-Vault/files/8681867/Voter_forms_use_case_diagrams.drawio.pdf)
+
 2.
+[Use_case_diagram_for_websitepdf.pdf](https://github.com/COS301-SE-2022/Vote-Vault/files/8681871/Use_case_diagram_for_websitepdf.pdf)
+
 3. 
   ## Requirements
    - A voting official will be able to login to the mobile application in which they gain authority to assist in any registration problems regarding voters.
