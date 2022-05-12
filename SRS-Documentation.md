@@ -28,14 +28,14 @@ The voting system utilizes a mobile application on which voting officials will n
 ![image](https://user-images.githubusercontent.com/93199902/168149873-909c3a42-126d-4903-b8c5-bab36e0e0b34.png)
 
   ## Requirements
-   - A voting official will be able to login to the mobile application in which they gain authority to assist in any registration problems regarding voters.
-   - A voter should be able to scan their ID on the mobile app to complete the voting process.
-   - A vote together with other information from the voting process should be stored on the blockchain.
-   - A blockchain application should make use of smart contracts to count and register votes.
-   - The website should allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
-   - Different voting occasions should call for dynamically created voting forms with added voting fields that are not hard coded for each voting occasion with regards to the specific voting event.
-   - Front-end (Mobile application) should render the the form according to predefined standard.
-   - Voters should have a alternative to registering with a voting official. They should be able to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
+   - A voting official must be able to log into the mobile application in which they gain authority to assist in registering voters.
+   - A voter must be able to scan their ID on the mobile app to complete the voting process.
+   - A vote, together with other information from the voting process, must be stored on the blockchain.
+   - The blockchain application must make use of smart contracts to count and register votes.
+   - The website must allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
+   - Voting forms must be created dynamically according to the voting occasion. Added voting fields must not be hardcoded.
+   - The mobile application must render the voting forms according to predefined standard.
+   - Voters must have the option to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
 
   ## Subsystems
 
