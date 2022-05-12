@@ -45,11 +45,11 @@ The voting system utilizes a mobile application on which voting officials will n
    3. Get ID Number
    4. Scan ID
    5. Home Page
-   7. Analytics Page
-   8. Vote Results Page
-   9. How To Page
-   10. Generate Voting Ballots
-   11. Cast Vote
+   6. Analytics Page
+   7. Vote Results Page
+   8. How To Page
+   9. Generate Voting Ballots
+   10. Cast Vote
 
 # Service Contracts
 # Class diagram
@@ -75,3 +75,4 @@ The voting system utilizes a mobile application on which voting officials will n
    2. The process of registering a voter or generating ballots must be streamlined so that it can be done in a quick and efficient manner.
    3. The website must have a clear indication of where to view what results/statistics.
 # Trace-ability matrix
+![image](https://user-images.githubusercontent.com/93199902/168167518-2bb61c85-7fc3-4545-80f0-776bc59ff981.png)
