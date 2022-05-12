@@ -17,7 +17,9 @@ The voting system utilizes a mobile application on which voting officials will n
 # Functional requirements
 
   ## Use Cases
-
+1. 
+2.
+3. 
   ## Requirements
    - A voting official will be able to login to the mobile application in which they gain authority to assist in any registration problems regarding voters.
    - A voter should be able to scan their ID on the mobile app to complete the voting process.
