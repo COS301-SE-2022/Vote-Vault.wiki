@@ -49,6 +49,7 @@ The voting system utilizes a mobile application on which voting officials will n
    8. Vote Results Page
    9. How To Page
    10. Generate Voting Ballots
+   11. Cast Vote
 
 # Service Contracts
 # Class diagram
