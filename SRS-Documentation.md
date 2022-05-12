@@ -40,7 +40,15 @@ The voting system utilizes a mobile application on which voting officials will n
    8. Voters must have the option to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
 
   ## Subsystems
-   The subsystems are indicated with the "<<includes>>" and "<<extends>>" tags in the use case diagrams at the start of this section.
+   1. Get First Name
+   2. Get Last Name
+   3. Get ID Number
+   4. Scan ID
+   5. Home Page
+   7. Analytics Page
+   8. Vote Results Page
+   9. How To Page
+   10. Generate Voting Ballots
 
 # Service Contracts
 # Class diagram
