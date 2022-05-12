@@ -28,14 +28,14 @@ The voting system utilizes a mobile application on which voting officials will n
 ![image](https://user-images.githubusercontent.com/93199902/168149873-909c3a42-126d-4903-b8c5-bab36e0e0b34.png)
 
   ## Requirements
-   - A voting official must be able to log into the mobile application in which they gain authority to assist in registering voters.
-   - A voter must be able to scan their ID on the mobile app to complete the voting process.
-   - A vote, together with other information from the voting process, must be stored on the blockchain.
-   - The blockchain application must make use of smart contracts to count and register votes.
-   - The website must allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
-   - Voting forms must be created dynamically according to the voting occasion. Added voting fields must not be hardcoded.
-   - The mobile application must render the voting forms according to predefined standard.
-   - Voters must have the option to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
+   1. A voting official must be able to log into the mobile application in which they gain authority to assist in registering voters.
+   2. A voter must be able to scan their ID on the mobile app to complete the voting process.
+   3. A vote, together with other information from the voting process, must be stored on the blockchain.
+   4. The blockchain application must make use of smart contracts to count and register votes.
+   5. The website must allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
+   6. Voting forms must be created dynamically according to the voting occasion. Added voting fields must not be hardcoded.
+   7. The mobile application must render the voting forms according to predefined standard.
+   8. Voters must have the option to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
 
   ## Subsystems
    The subsystems are indicated with the "<<includes>>" and "<<extends>>" tags in the use case diagrams at the start of this section.
@@ -43,4 +43,19 @@ The voting system utilizes a mobile application on which voting officials will n
 # Service Contracts
 # Class diagram
 # Quality requirements
+  ##Performance Quality Requirements
+   1. The system must be able to handle a large amount of votes being cast at the same time without a noticeable loss to performance.
+   2. When casting a vote the system must record and store the vote instantaneously.
+  ##Reliability Quality Requirements
+   1. The system must not crash during any point of the voting process.
+  ##Scalability Quality Requirements
+   1. The system must be able to accommodate different types of elections.
+   2. The system must be able to handle elections which have a small voter turnout, to elections with a large voter turnout.
+  ##Security Maintainability Quality Requirements
+   1. The storage/counting of votes must not be compromised at any point in time since the results must be viewable in the future.
+   2. No one must have access to the results of elections.
+  ##Usability Quality Requirements
+   1. The app must be easy to use for voting officials.
+   2. The process of registering a voter or generating ballots must be streamlined so that it can be done in a quick and efficient manner.
+   3. The website must have a clear indication of where to view what results/statistics.
 # Trace-ability matrix
