@@ -18,6 +18,7 @@ The voting system utilizes a mobile application on which voting officials will n
 
   ## Use Cases
 1. Ballot Forms Use Case Diagram
+
 ![image](https://user-images.githubusercontent.com/93199902/168149547-7dfb4bc8-31e9-40fc-863c-a1f18f2b330a.png)
 
 2. Website Displaying Results Use Case Diagram
