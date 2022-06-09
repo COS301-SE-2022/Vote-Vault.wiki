@@ -7,12 +7,14 @@ The voting system utilizes a mobile application on which voting officials will n
 # User characteristics
 
   ## Voters
+   - Voters will use the application to register to vote for an election.
    - Voters will use the application to cast a vote in an election.
    - Voters will use the website to view the results of an election.
   ## Voting Officials
    - Voting Officials will use the application to:
         * Register voters so that they will be able to vote in the upcoming election.
         * Add nominees to voting ballots using a dashboard.
+        * Create and manage elections.
 
 # Functional requirements
 
@@ -34,10 +36,10 @@ The voting system utilizes a mobile application on which voting officials will n
    2. A voter must be able to scan their ID on the mobile app to complete the voting process.
    3. A vote, together with other information from the voting process, must be stored on the blockchain.
    4. The blockchain application must make use of smart contracts to count and register votes.
-   5. The website must allow the public to see the voting progress and the website will also show validated votes from the blockchain as well as other voting metrics like voter turnout, voter age distribution etc.
-   6. Voting forms must be created dynamically according to the voting occasion. Added voting fields must not be hardcoded.
+   5. The website must allow the public to see the voting progress and results.
+   6. Voting forms must be created dynamically.
    7. The mobile application must render the voting forms according to predefined standard.
-   8. Voters must have the option to register through the mobile application by scanning their ID and receiving the same voting form as with voting at a voting stand with a voting official present.
+   8. Voters must have the option to register through the mobile application by scanning their ID and receiving a voting form.
 
   ## Subsystems
    1. Get First Name
