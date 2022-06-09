@@ -42,8 +42,8 @@ Usability Quality Requirements
 - Votes have to be stored on a blockchain instead of a database.
 
 # Technology choices
-Technologies used:
-- Ionic Angular for voting app, Angular for website.
+## Ionic Angular for voting app, Angular for website:
+
 Ionic Angular was an obvious choice for multiple mobile platforms since a single codebase can be used to build for iOS and Android.
 The reason we chose Angular as the framework and not Vue or React was because of security. Voting is security-sensitive, and since Angular is the most secure client-side web framework, it was an obvious choice.
 
@@ -55,12 +55,13 @@ Pros of Angular:
 Cons of Angular:
 - Performance: dynamic applications can have inhibited performance due to size.
 
-2.	Firestore for database (data-tier):
-        		1. Firestore is a scalable, real time NoSQL database with strong reliability.
-		The reason Firestore is used for the system is because of it’s availability and 
-		scalability, which is necessary to satisfy the system’s quality requirements.
+## Firestore for database (data-tier):
+
+Firestore is a scalable, real time NoSQL database with strong reliability.
+The reason Firestore is used for the system is because of it’s availability and 
+scalability, which is necessary to satisfy the system’s quality requirements.
 		
-		Pros of Firestore:
+Pros of Firestore:
 - High scalability and reliability.
 - Authentication.
 - Real-time data storage and retrieval.
