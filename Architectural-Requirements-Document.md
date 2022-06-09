@@ -36,7 +36,7 @@ Usability Quality Requirements
 - The website must have a clear indication of where to view what results/statistics.
 
 # Architectural design & pattern
- 
+![architecute](https://user-images.githubusercontent.com/93199902/172950814-81a1720b-07f9-41f3-ba90-0301b3c58b59.png) 
 
 # Architectural constraints
 - Votes have to be stored on a blockchain instead of a database.
