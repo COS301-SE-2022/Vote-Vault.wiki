@@ -6,4 +6,4 @@ Welcome to the Vote-Vault wiki!
 * [SRS documentation Demo 2](https://github.com/COS301-SE-2022/Vote-Vault/wiki/SRS-Documentation-D2)
 * [Project Board](https://github.com/COS301-SE-2022/Vote-Vault/projects)
 * [Team member description and professional profile](https://github.com/COS301-SE-2022/Vote-Vault/wiki/Meet-The-Team)
-* [Architectural Design Document](https://github.com/COS301-SE-2022/Vote-Vault/wiki/Architectural-Design-Document)
+* [Architectural Design Document](https://github.com/COS301-SE-2022/Vote-Vault/wiki/Architectural-Requirements-Document)
