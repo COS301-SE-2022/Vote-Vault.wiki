@@ -28,6 +28,17 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 
 ![voterdashboard](https://user-images.githubusercontent.com/93199902/181637426-de6f4443-8bd0-4543-90eb-03bf807cc324.png)
 
+7 ) To vote in an election you will first need to scan the barcode on the back of your ID card.
+
+8 ) If you are eligible to vote and you have not voted for the election already, you will be taken to the ballots for the election.
+
+![scanid](https://user-images.githubusercontent.com/93199902/181641227-2a496c4d-6da3-4f19-996e-63ade3e656cb.png)
+
+9 ) Once the ballots are displayed you will be able to cast your vote for your preferred candidate.
+
+10 ) Once you have selected a candidate on each ballot you can cast your vote and it will be securely stored.
+
+11 ) Afterwards you will be taken back to the list of elections and you won't be able to vote for the same election twice.
 * User must select and election in which they want to vote.
 * User then start the voting process by scanning their ID (to register). Thus only allowing one vote per person. 
 * Once the ID is scanned and processed, users can select the specific ballot they wish to vote on. 
