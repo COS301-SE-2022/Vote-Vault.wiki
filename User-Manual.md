@@ -22,6 +22,12 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 
 4 ) As a voter you will be greeted with a list of ongoing elections.
 
+5 ) To register or vote in an election, select the election you would like to participate in.
+
+6 ) A menu will popup giving you the option to vote for that election.
+
+![voterdashboard](https://user-images.githubusercontent.com/93199902/181637426-de6f4443-8bd0-4543-90eb-03bf807cc324.png)
+
 * User must select and election in which they want to vote.
 * User then start the voting process by scanning their ID (to register). Thus only allowing one vote per person. 
 * Once the ID is scanned and processed, users can select the specific ballot they wish to vote on. 
