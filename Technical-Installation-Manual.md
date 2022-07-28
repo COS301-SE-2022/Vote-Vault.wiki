@@ -24,7 +24,7 @@ The second component is the app. The app can be deployed by going to the feature
 For the back-end, once you have Ganache installed and running, the code in the system files will do the work for the blockchain. (insert rules for deploying and running the database)
 
 ### Version numbers of software used:
-* Angular - Version 13 or newer. 
-* Ionic - Version 6.
-* Ganache - Truffle version 5.0.2. 
+* Angular - Version 13.2.7 
+* Ionic - Version 6.20.1
+* Ganache - Truffle version 5.0.2 
 
