@@ -39,6 +39,7 @@ The project uses several libraries to perform the specific functions required. A
 # File Structure
 
 ├── Backend
+
 |   ├── Blockchain
 |       ├── build //Where smart contracts are handled
 |       ├── contracts //Where smart contracts are handled
