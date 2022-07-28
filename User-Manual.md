@@ -4,14 +4,18 @@
 Vote Vault is a system that provides a secure and remote online voting platform. It allows admin users to create and manage elections, wherein normal users will be able to vote. The results of elections and additional information are viewable on a website.
 
 ### Website
-* The [website](http://vote-vault.vercel.app/) can be accessed from any device with an internet connection and browser support. 
+* The [website](http://vote-vault.vercel.app/) can be accessed from any device with an internet connection and browser support.
 * Analytics page shows some metrics regarding the current vote.
 * Results page shows the live results of the current vote session.
-* How to page describes how the website is used. 
-* The History page shows results of previous voting sessions. 
-* Results and History pages have drop down menus to select the desired output. 
+* How to page describes how the website is used.
+* The History page shows results of previous voting sessions.
+* Results and History pages have drop down menus to select the desired output.
 
 ### Voting App
+* When the app is first started you will be greeted with a welcome page.
+* If you want to register or vote in an election, click on the "VIEW ELECTIONS" button.
+* If you are an admin that wants to create or manage elections click on the "ADMIN LOGIN" button.
+* ![welcomepageapp](https://user-images.githubusercontent.com/93199902/181636431-68110292-a7de-4820-94d6-9d0f1f4fd591.png)
 * The voting app allows users (voters and admin) to place their votes in a secure manner.
 * User must select and election in which they want to vote.
 * User then start the voting process by scanning their ID (to register). Thus only allowing one vote per person. 
