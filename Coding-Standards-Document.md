@@ -40,7 +40,7 @@ The project uses several libraries to perform the specific functions required. A
 
 ├── Backend
 
-|...├── Blockchain
+|&emsp;├── Blockchain
 
 |.......├── build //Where smart contracts are handled
 
