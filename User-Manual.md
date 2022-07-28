@@ -1,4 +1,7 @@
-## User Manual
+# User Manual
+
+## Introduction
+Vote Vault is a system that allows users to place votes in an election. The votes are secured using blockchain technology. Elections are setup by admin users and regular voters do not have access to functions besides voting and viewing election analytics, results and previous election outcomes. 
 
 ### Website
 * Website can be accessed from any device and showcases the current voting results and metrics. 
