@@ -3,12 +3,10 @@
 ## Technical Installation
 ### Introduction 
 The following document provides details about how to go about installing and setting up the Vote Vault project to perform all the functions provided.
-The full system is comprised of both front-end and back-end aspects which both have more subsystems. The front-end comprises of the website to view voting information and the voting app where officials and voters can register and/or login to complete the voting process. The back-end comprises of an API, a service that is provided by Cloud Firestore, a database, also powered by Cloud Firestore and finally the blockchain which in this case is Ethereum. 
-The first things that need to be installed is an IDE to run the project. Ideally an IDE that can run a git bash terminal (a good one that can be used over operating systems is Visual Studio Code provided by Microsoft and is free). 
-There are several libraries to install for the front-end most of which can be installed via the terminal with commands. The back-end requires certain software to be installed to run the blockchain. 
+The full system is comprised of both front-end and back-end aspects which both have more subsystems. The front-end comprises of the website to view voting information and the voting app where officials and voters can register and/or login to complete the voting process. All the frontend functionality was developed with Angular and Angular Ionic. The back-end comprises of an API, a service that is provided by Cloud Firestore, a database, also powered by Cloud Firestore and finally the blockchain which in this case is Ethereum.
 
 ### Prerequisites
-The basic requirements required to run the system is a computer capable of running an IDE and web browser. Then as stated above an IDE is required to manipulate the repository code to run the features. A web browser needs to be installed to view the website and mobile app on your computer. 
+The basic requirements required to run the system is a computer capable of running a text editor and web browser. A text editor is required to manipulate the repository code to run the features. A web browser needs to be installed to view the website and mobile app on your computer. 
 
 The front-end libraries that need to be installed include the Angular library (link to installation and setup guide - https://angular.io/guide/setup-local), and the ionic library (link to installation guide - https://ionicframework.com/docs/intro/cli) which requires a node.js installation. The angular library is used to run the website from the terminal (localhost version) and the ionic library is used to run the mobile app from the terminal (localhost version). 
 
