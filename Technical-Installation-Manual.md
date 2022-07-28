@@ -21,6 +21,7 @@ To install the software to run Vote Vault go to the following link for the GitHu
 There are two components to deploy in order to run the front-end part of the project. The first is the website. This can be deployed and run through the terminal in the IDE. Ensure that you are in the feature-website branch and have angular installed. You can then run the ng serve command to deploy the website. Note that from the IDE you are running a local version of the project and that you need to use the following link - localhost:4200/home in the browser to run the website. 
 The second component is the app. The app can be deployed by going to the feature-Mobile-App branch and ensuring you have the ionic library installed. You can then run the ionic serve command to deploy the app to be run, once again as a local version and the following link - (insert link).
 For the back-end, once you have Ganache installed and running, the code in the system files will do the work for the blockchain. (insert rules for deploying and running the database)
+Use the following link to view the User Manual - 
 
 ### Version numbers of software used:
 * Angular - Version 13.2.7 
