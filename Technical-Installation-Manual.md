@@ -6,7 +6,6 @@ The following document provides details about how to go about installing and set
 The full system is comprised of both front-end and back-end aspects which both have more subsystems. The front-end comprises of the website to view voting information and the voting app where officials and voters can register and/or login to complete the voting process. The back-end comprises of an API, a service that is provided by Cloud Firestore, a database, also powered by Cloud Firestore and finally the blockchain which in this case is Ethereum. 
 The first things that need to be installed is an IDE to run the project. Ideally an IDE that can run a git bash terminal (a good one that can be used over operating systems is Visual Studio Code provided by Microsoft and is free). 
 There are several libraries to install for the front-end most of which can be installed via the terminal with commands. The back-end requires certain software to be installed to run the blockchain. 
-//How to clone master repo 
 
 ### Prerequisites
 the basic requirements required to run the system is a computer capable of running an IDE and web browser. Then as stated above an IDE is required to manipulate the repository code to run the features. A web browser needs to be installed to view the website and mobile app on your computer. 
