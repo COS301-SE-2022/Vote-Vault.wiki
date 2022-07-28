@@ -8,7 +8,7 @@ The first things that need to be installed is an IDE to run the project. Ideally
 There are several libraries to install for the front-end most of which can be installed via the terminal with commands. The back-end requires certain software to be installed to run the blockchain. 
 
 ### Prerequisites
-the basic requirements required to run the system is a computer capable of running an IDE and web browser. Then as stated above an IDE is required to manipulate the repository code to run the features. A web browser needs to be installed to view the website and mobile app on your computer. 
+The basic requirements required to run the system is a computer capable of running an IDE and web browser. Then as stated above an IDE is required to manipulate the repository code to run the features. A web browser needs to be installed to view the website and mobile app on your computer. 
 
 The front-end libraries that need to be installed include the Angular library (link to installation and setup guide - https://angular.io/guide/setup-local), and the ionic library (link to installation guide - https://ionicframework.com/docs/intro/cli) which requires a node.js installation. The angular library is used to run the website from the terminal (localhost version) and the ionic library is used to run the mobile app from the terminal (localhost version). 
 
