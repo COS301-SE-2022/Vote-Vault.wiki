@@ -4,7 +4,7 @@
 Vote Vault is a system that provides a secure and remote online voting platform. It allows admin users to create and manage elections, wherein normal users will be able to vote. The results of elections and additional information are viewable on a website.
 
 ### Website
-* The website can be accessed from any device [here](http://vote-vault.vercel.app/). 
+* The [website](http://vote-vault.vercel.app/) can be accessed from any device with an internet connection and browser support. 
 * Analytics page shows some metrics regarding the current vote.
 * Results page shows the live results of the current vote session.
 * How to page describes how the website is used. 
