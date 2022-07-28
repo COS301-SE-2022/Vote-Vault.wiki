@@ -13,10 +13,15 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 
 ### Voting App
 1 ) When the app is first started you will be greeted with a welcome page.
+
 2 ) If you want to register or vote in an election, click on the "VIEW ELECTIONS" button. (GOTO point 4)
+
 3 ) If you are an admin that wants to create or manage elections click on the "ADMIN LOGIN" button. (GOTO point )
+
 ![welcomepageapp](https://user-images.githubusercontent.com/93199902/181636431-68110292-a7de-4820-94d6-9d0f1f4fd591.png)
+
 4 ) As a voter you will be greeted with a list of ongoing elections.
+
 * User must select and election in which they want to vote.
 * User then start the voting process by scanning their ID (to register). Thus only allowing one vote per person. 
 * Once the ID is scanned and processed, users can select the specific ballot they wish to vote on. 
