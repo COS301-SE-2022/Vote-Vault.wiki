@@ -62,19 +62,20 @@ The voting system utilizes a mobile application on which voting officials will n
 # Quality requirements
 
   ## Performance Quality Requirements
-   1. The system must be able to handle a large amount of votes being cast at the same time without a noticeable loss to performance.
-   2. When casting a vote the system must record and store the vote instantaneously.
+   1. The system must be able to handle at least 1000 votes being cast at the same time without a noticeable loss to performance.
+   2. When casting a vote the system must record and store the vote on the blockchain within 5 seconds.
 
   ## Reliability Quality Requirements
-   1. The system must not crash during any point of the voting process.
+   1. The system must have a 100% uptime during an election.
 
   ## Scalability Quality Requirements
    1. The system must be able to accommodate different types of elections.
-   2. The system must be able to handle elections which have a small voter turnout, to elections with a large voter turnout.
+   2. The system must be able to handle elections where thousands of people might vote at the same time.
 
   ## Security Maintainability Quality Requirements
    1. The storage/counting of votes must not be compromised at any point in time since the results must be viewable in the future.
    2. No one must have access to the results of elections.
+   3. Role-based access control is used so that only admins can create and manage elections.
 
   ## Usability Quality Requirements
    1. The app must be easy to use for voting officials.
