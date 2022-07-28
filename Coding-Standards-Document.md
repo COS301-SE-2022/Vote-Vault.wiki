@@ -41,42 +41,83 @@ The project uses several libraries to perform the specific functions required. A
 ├── Backend
 
 |   ├── Blockchain
+
 |       ├── build //Where smart contracts are handled
+
 |       ├── contracts //Where smart contracts are handled
+
 |       ├── migrations //Where migrations are handled
+
 |       ├── .env
+
 |       ├── bs-config.json
+
 |       ├── package-lock.json
+
 |       ├── package.json
+
 |       ├── send.js
+
 |       ├── truffle-config.js
+
 ├── Frontend
+
 |   ├── Voting App
+
 |       ├── VoteVault
+
 |           ├── android //Android build of VoteVault app
+
 |           ├── app
+
 |           ├── e2e
+
 |           ├── ios //IOS build of VoteVault app
+
 |           ├── resources //cordova icon resources
+
 |           ├── src
+
 |               ├── abi //blockchain
+
 |               ├── api //connection to blockchain
+
 |               ├── app //components and source files of app
+
 |               ├── assets //images and icons used for app
+
 |               ├── environments
+
 |               ├── theme //scss global variables
+
 |               ├── global.scss
+
 |               ├── index.html
+
 |               ├── main.ts
+
 |               ├── polyfill.ts
+
 |               ├── test.ts
+
 |               ├── zone-flags.ts
+
 |           ├── Automatically generated ts and json files //testing and dependency files
+
 |   ├── Website
+
 |       ├── Vote-Vault-Website
+
 |           ├── src
+
 |               ├── app
+
 |               ├── assets
+
 |               ├── environments
+
 |               ├── images
+
+|               ├── favicon.ico
+
 |           ├── Automatically generated ts and json files //testing and dependency files
