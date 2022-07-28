@@ -5,11 +5,23 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 
 ### Website
 * The [website](http://vote-vault.vercel.app/) can be accessed from any device with an internet connection and browser support.
+
 * Analytics page shows some metrics regarding the current vote.
+![image](https://user-images.githubusercontent.com/19359163/181645062-1c6ba32f-715b-46e0-9072-867bfe455673.png)
+
 * Results page shows the live results of the current vote session.
+![image](https://user-images.githubusercontent.com/19359163/181645128-f9424a10-d865-4c61-ad9a-29b1ec1dffa4.png)
+
 * How to page describes how the website is used.
+![image](https://user-images.githubusercontent.com/19359163/181645201-23747073-a67d-4b31-a13d-00c9a19d9893.png)
+![image](https://user-images.githubusercontent.com/19359163/181645237-9d47b6d9-8c25-4257-8a89-02da1f940903.png)
+
 * The History page shows results of previous voting sessions.
+![image](https://user-images.githubusercontent.com/19359163/181645285-00fa485f-33e7-4ef4-a4bd-84428d798d2b.png)
+
 * Results and History pages have drop down menus to select the desired output.
+![image](https://user-images.githubusercontent.com/19359163/181645361-c55166da-129e-4c7e-a02e-49755fc0b2e3.png)
+
 
 ### Voting App
 1 ) When the app is first started you will be greeted with a welcome page.
