@@ -4,7 +4,7 @@ The project uses several libraries to perform the specific functions required. A
 
 ## Libraries used in the project:
 * Website is created using HTML, CSS, Angular and typescript.
-* Voting app is created using HTML and typescript.
+* Voting app is created using Ionic Angular, HTML and typescript.
 * Blockchain used is Ethereum and solidity as the programming language.
 * The database service used is Firestore.
 * API is implemented through the Firestore API service. 
@@ -14,18 +14,17 @@ The project uses several libraries to perform the specific functions required. A
 * All current HTML standards should be used.
 
 ## CSS:
-* All CSS must be done in files with the extension .css.
+* All CSS must be done in files with the extension .scss.
 * Used for styling and responsiveness of front-end components.
 * Bootstrap can be used.
 
 ## Typescript:
-* Must done in files with the .ts extension.
+* Must be done in files with the .ts extension.
 * All typescript functionalities can be utilised to perform tasks.
 
 ## Angular:
 * Angular components can be used for front-end services.
 * Angular components should be placed in the HTML files.
-* Must be used as much as possible and JavaScript should be used as minimal as possible.
 
 ## Blockchain:
 * Blockchain used is Ethereum. 
@@ -36,3 +35,47 @@ The project uses several libraries to perform the specific functions required. A
 * Blockchain relies on services provided by Ganash and the Truffle suite.
 * Database and API relies on services provided by Firestore.
 * Some backend services rely on node.js functions.
+
+# File Structure
+
+├── Backend
+|   ├── Blockchain
+|       ├── build //Where smart contracts are handled
+|       ├── contracts //Where smart contracts are handled
+|       ├── migrations //Where migrations are handled
+|       ├── .env
+|       ├── bs-config.json
+|       ├── package-lock.json
+|       ├── package.json
+|       ├── send.js
+|       ├── truffle-config.js
+├── Frontend
+|   ├── Voting App
+|       ├── VoteVault
+|           ├── android //Android build of VoteVault app
+|           ├── app
+|           ├── e2e
+|           ├── ios //IOS build of VoteVault app
+|           ├── resources //cordova icon resources
+|           ├── src
+|               ├── abi //blockchain
+|               ├── api //connection to blockchain
+|               ├── app //components and source files of app
+|               ├── assets //images and icons used for app
+|               ├── environments
+|               ├── theme //scss global variables
+|               ├── global.scss
+|               ├── index.html
+|               ├── main.ts
+|               ├── polyfill.ts
+|               ├── test.ts
+|               ├── zone-flags.ts
+|           ├── Automatically generated ts and json files //testing and dependency files
+|   ├── Website
+|       ├── Vote-Vault-Website
+|           ├── src
+|               ├── app
+|               ├── assets
+|               ├── environments
+|               ├── images
+|           ├── Automatically generated ts and json files //testing and dependency files
