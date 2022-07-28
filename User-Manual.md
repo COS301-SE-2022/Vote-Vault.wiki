@@ -16,7 +16,7 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 
 2 ) If you want to register or vote in an election, click on the "VIEW ELECTIONS" button. (GOTO point 4)
 
-3 ) If you are an admin that wants to create or manage elections click on the "ADMIN LOGIN" button. (GOTO point )
+3 ) If you are an admin that wants to create or manage elections click on the "ADMIN LOGIN" button. (GOTO point 12)
 
 ![welcomepageapp](https://user-images.githubusercontent.com/93199902/181636431-68110292-a7de-4820-94d6-9d0f1f4fd591.png)
 
@@ -39,6 +39,17 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 10 ) Once you have selected a candidate on each ballot you can cast your vote and it will be securely stored.
 
 11 ) Afterwards you will be taken back to the list of elections and you won't be able to vote for the same election twice.
+
+12 ) As an admin you will first need to login with your credentials.
+
+![adminlogin](https://user-images.githubusercontent.com/93199902/181641725-cff77df7-403a-462d-aab3-eccc288d13c0.png)
+
+13 ) After you've successfully logged in, you will see a list of all the elections you as an admin have created.
+
+14 ) From here you can select an election and help voters register for it or you can close the election.
+
+![admindashboard](https://user-images.githubusercontent.com/93199902/181641971-a037880d-411b-4ca2-ac62-1eb20d28f9ad.png)
+
 * User must select and election in which they want to vote.
 * User then start the voting process by scanning their ID (to register). Thus only allowing one vote per person. 
 * Once the ID is scanned and processed, users can select the specific ballot they wish to vote on. 
