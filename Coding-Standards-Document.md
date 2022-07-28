@@ -40,25 +40,25 @@ The project uses several libraries to perform the specific functions required. A
 
 ├── Backend
 
-|&emsp;├── Blockchain
+|&emsp;&emsp;├── Blockchain
 
-|.......├── build //Where smart contracts are handled
+|&emsp;&emsp;&emsp;&emsp;├── build //Where smart contracts are handled
 
-|       ├── contracts //Where smart contracts are handled
+|&emsp;&emsp;&emsp;&emsp;├── contracts //Where smart contracts are handled
 
-|       ├── migrations //Where migrations are handled
+|&emsp;&emsp;&emsp;&emsp;├── migrations //Where migrations are handled
 
-|       ├── .env
+|&emsp;&emsp;&emsp;&emsp;├── .env
 
-|       ├── bs-config.json
+|&emsp;&emsp;&emsp;&emsp;├── bs-config.json
 
-|       ├── package-lock.json
+|&emsp;&emsp;&emsp;&emsp;├── package-lock.json
 
-|       ├── package.json
+|&emsp;&emsp;&emsp;&emsp;├── package.json
 
-|       ├── send.js
+|&emsp;&emsp;&emsp;&emsp;├── send.js
 
-|       ├── truffle-config.js
+|&emsp;&emsp;&emsp;&emsp;├── truffle-config.js
 
 ├── Frontend
 
