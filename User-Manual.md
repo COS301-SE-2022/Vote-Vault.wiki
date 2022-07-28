@@ -6,21 +6,26 @@ Vote Vault is a system that provides a secure and remote online voting platform.
 ### Website
 * The [website](http://vote-vault.vercel.app/) can be accessed from any device with an internet connection and browser support.
 
-* Analytics page shows some metrics regarding the current vote.
+* The first page a user will see when visiting the website is the home page. This will provide an introduction to how the app should be used as well as links to where the app can be downloaded.
+
+![image](https://user-images.githubusercontent.com/19359163/181646510-b7faf66c-6d38-498c-9686-1390e93e551a.png)
+
+
+* Analytics page shows some metrics regarding the current election that is ongoing - this will include gender, age as well as location details.
 
 ![image](https://user-images.githubusercontent.com/19359163/181645062-1c6ba32f-715b-46e0-9072-867bfe455673.png)
 
-* Results page shows the live results of the current vote session.
+* Results page shows the live results of the current election - the details of the votes each party received will be shown here.
 
 ![image](https://user-images.githubusercontent.com/19359163/181645128-f9424a10-d865-4c61-ad9a-29b1ec1dffa4.png)
 
-* How to page describes how the website is used.
+* How to page describes how voters can register to vote, as well as to actually vote.
 
 ![image](https://user-images.githubusercontent.com/19359163/181645201-23747073-a67d-4b31-a13d-00c9a19d9893.png)
 
 ![image](https://user-images.githubusercontent.com/19359163/181645237-9d47b6d9-8c25-4257-8a89-02da1f940903.png)
 
-* The History page shows results of previous voting sessions.
+* The History page shows results of previous elections.
 
 ![image](https://user-images.githubusercontent.com/19359163/181645285-00fa485f-33e7-4ef4-a4bd-84428d798d2b.png)
 
