@@ -62,62 +62,72 @@ The project uses several libraries to perform the specific functions required. A
 
 ├── Frontend
 
-|   ├── Voting App
+|&emsp;&emsp;├── Voting App
 
-|       ├── VoteVault
+|&emsp;&emsp;&emsp;&emsp;├── VoteVault
 
-|           ├── android //Android build of VoteVault app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── android //Android build of VoteVault app
 
-|           ├── app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── app
 
-|           ├── e2e
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── e2e
 
-|           ├── ios //IOS build of VoteVault app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── ios //IOS build of VoteVault app
 
-|           ├── resources //cordova icon resources
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── resources //cordova icon resources
 
-|           ├── src
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── src
 
-|               ├── abi //blockchain
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── abi //blockchain
 
-|               ├── api //connection to blockchain
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── api //connection to blockchain
 
-|               ├── app //components and source files of app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── app //components and source files of app
 
-|               ├── assets //images and icons used for app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── assets //images and icons used for app
 
-|               ├── environments
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── environments
 
-|               ├── theme //scss global variables
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── theme //scss global variables
 
-|               ├── global.scss
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── global.scss
 
-|               ├── index.html
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── index.html
 
-|               ├── main.ts
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── main.ts
 
-|               ├── polyfill.ts
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── polyfill.ts
 
-|               ├── test.ts
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── test.ts
 
-|               ├── zone-flags.ts
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── zone-flags.ts
 
-|           ├── Automatically generated ts and json files //testing and dependency files
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── Automatically generated ts and json files //testing and dependency files
 
-|   ├── Website
+|&emsp;&emsp;├── Website
 
-|       ├── Vote-Vault-Website
+|&emsp;&emsp;&emsp;&emsp;├── Vote-Vault-Website
 
-|           ├── src
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── src
 
-|               ├── app
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── app //source code for website
 
-|               ├── assets
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── assets //images and icons used for website
 
-|               ├── environments
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── environments
 
-|               ├── images
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── images
 
-|               ├── favicon.ico
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── favicon.ico
 
-|           ├── Automatically generated ts and json files //testing and dependency files
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── index.html
+
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── main.ts
+
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── polyfills.ts
+
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── styles.css
+
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├──test.ts
+
+|&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;├── Automatically generated ts and json files //testing and dependency files
