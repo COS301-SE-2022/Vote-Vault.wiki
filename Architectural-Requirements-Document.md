@@ -16,10 +16,12 @@ Three-tier pattern:
 
 # Architectural quality requirements
 Performance Quality Requirements:
-- The system must be able to handle many votes being cast at the same time without a noticeable loss to performance. (Scalable up to 1000 votes at the same time)
+- The system must be able to handle many votes being cast at the same time without a noticeable loss to performance. (Scalable up to 1000 votes in 3 seconds)
 - When casting a vote the system must record and store the vote instantaneously.
 
 Reliability Quality Requirements
+- The blockchain must be up and running at all times.
+- The database must be up and running at all times.
 - The system must not crash during any point of the voting process.
 
 Scalability Quality Requirements
