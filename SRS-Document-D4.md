@@ -25,7 +25,8 @@ The voting system utilizes a mobile application on which voting officials will n
 
 2. Website Displaying Results Use Case Diagram
 
-![image](https://user-images.githubusercontent.com/93199902/168149471-f8555b9d-ae96-4428-a640-f1baf3dafe4a.png)
+![Website Use Case Diagram](https://user-images.githubusercontent.com/93200003/193088948-a3abfe73-5f4d-4ef4-ab6e-b63bd1391a08.jpg)
+
 
 3. Voter Registration Use Case Diagram
 
