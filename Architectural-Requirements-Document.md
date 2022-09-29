@@ -43,6 +43,10 @@ Usability Quality Requirements
 # Architectural constraints
 - Votes have to be stored on a blockchain instead of a database.
 
+# Deployment Diagram
+![Deployment Diagram](https://user-images.githubusercontent.com/93200003/193080226-2b4884f1-3c97-4151-83ee-c42ba7e82e56.jpg)
+
+
 # Technology choices
 ## Ionic Angular for voting app, Angular for website:
 
